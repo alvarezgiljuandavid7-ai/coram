@@ -1,0 +1,13 @@
+# Mirrors the no-cache rules from vercel.json for the app shell and auth routes.
+/
+  Cache-Control: no-cache, no-store, must-revalidate
+/app/*
+  Cache-Control: no-cache, no-store, must-revalidate
+/admin/*
+  Cache-Control: no-cache, no-store, must-revalidate
+/login
+  Cache-Control: no-cache, no-store, must-revalidate
+/register
+  Cache-Control: no-cache, no-store, must-revalidate
+/forgot-password
+  Cache-Control: no-cache, no-store, must-revalidate

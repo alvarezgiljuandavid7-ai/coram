@@ -28,3 +28,4 @@ GoogleService-Info.plist
 *.aab
 *.ipa
 .testsprite/
+.wrangler/
